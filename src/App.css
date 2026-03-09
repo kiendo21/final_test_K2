@@ -1,0 +1,146 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  background: #ffffff;
+}
+
+.todo-container {
+  width: 100%;
+  max-width: 520px;
+}
+
+.todo-title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 40px;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 1px solid #d9d9d9;
+  margin-bottom: 18px;
+}
+
+.tab {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 0 0 14px 0;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #555555;
+}
+
+.active-tab::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -1px;
+  transform: translateX(-50%);
+  width: 90px;
+  height: 4px;
+  border-radius: 999px;
+  background: #2f80ed;
+}
+
+.add-form {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.add-form input {
+  flex: 1;
+  height: 48px;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  padding: 0 14px;
+  font-size: 14px;
+  outline: none;
+}
+
+.add-form input::placeholder {
+  color: #b0b0b0;
+}
+
+.add-form button {
+  width: 110px;
+  height: 48px;
+  border: none;
+  border-radius: 10px;
+  background: #2f80ed;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(47, 128, 237, 0.25);
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  color: #333333;
+}
+
+.task-left input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.completed-text {
+  text-decoration: line-through;
+  color: #666666;
+}
+
+.delete-one-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  color: #999999;
+}
+
+.delete-all-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 32px;
+}
+
+.delete-all-btn {
+  border: none;
+  background: #eb5757;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.empty-message {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #777;
+  text-align: center;
+}
